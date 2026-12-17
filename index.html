@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VoxelCraft JS</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="crosshair">+</div>
+  <div id="top-hud">
+    <div id="dimension-label">Dimension: Overworld</div>
+    <div id="health-bar">Health: ❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️</div>
+    <div id="boss-bar" class="hidden">ENDER DRAGON: <span id="boss-hp">200</span> / 200</div>
+  </div>
+
+  <div id="hotbar"></div>
+  <div id="crafting-menu" class="hidden">
+    <h3>Quick Craft (Press C to Close)</h3>
+    <div id="craft-list"></div>
+  </div>
+
+  <div id="controls-tip">
+    Click screen to lock mouse • WASD: Move • Space: Jump • L-Click: Break/Attack • R-Click: Place • 1-6: Slot • C: Craft • E: End Portal
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com",
+        "three/addons/": "https://unpkg.com"
+      }
+    }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
